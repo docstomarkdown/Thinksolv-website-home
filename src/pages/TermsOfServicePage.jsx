@@ -13,7 +13,7 @@ const TermsOfServicePage = () => {
       </header>
 
       <div className="privacy-content">
-        <p className="privacy-effective-date">Effective Date: August 19, 2026</p>
+        <p className="privacy-effective-date">Effective Date: December 4, 2026</p>
 
         <section className="privacy-section">
           <p className="privacy-text">
@@ -58,13 +58,34 @@ const TermsOfServicePage = () => {
           <h2 id="payments-subscriptions-refunds" className="privacy-section-title">2. Payments, subscriptions, and refunds</h2>
           <p className="privacy-text">
             <strong>Payment processing:</strong> Paid features of our Chrome
-            extensions are billed and processed by Lemon Squeezy, our authorized
-            payment processor and Merchant of Record. Lemon Squeezy handles
-            billing, payment collection, tax calculation, and receipt issuance on
-            our behalf.
+            extensions are billed and processed by Polar, our authorized
+            payment processor and Merchant of Record. Subscriptions bought
+            earlier through Lemon Squeezy, our previous Merchant of Record, stay
+            with Lemon Squeezy. Whichever of the two processed your purchase
+            handles billing, payment collection, tax calculation, and receipt
+            issuance on our behalf; your receipt shows which one it is.
           </p>
           <p className="privacy-text">
-            By purchasing a paid plan, you also agree to Lemon Squeezy&apos;s{" "}
+            By purchasing a paid plan, you also agree to the terms and privacy
+            policy of the provider that processes your purchase: Polar&apos;s{" "}
+            <a
+              href="https://polar.sh/legal/checkout-buyer-terms"
+              className="privacy-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              buyer terms
+            </a>{" "}
+            and{" "}
+            <a
+              href="https://polar.sh/legal/privacy-policy"
+              className="privacy-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              privacy policy
+            </a>
+            , or Lemon Squeezy&apos;s{" "}
             <a
               href="https://www.lemonsqueezy.com/terms"
               className="privacy-link"
@@ -73,7 +94,16 @@ const TermsOfServicePage = () => {
             >
               terms of service
             </a>{" "}
-            and privacy policy.
+            and{" "}
+            <a
+              href="https://www.lemonsqueezy.com/privacy"
+              className="privacy-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              privacy policy
+            </a>
+            .
           </p>
 
           <p className="privacy-text">
@@ -82,10 +112,12 @@ const TermsOfServicePage = () => {
             the renewal date.
           </p>
           <p className="privacy-text">
-            Lemon Squeezy sends a renewal reminder and receipt by email in
-            advance of each charge. It is your responsibility to review these
-            emails and to cancel your subscription before the renewal date if you
-            do not wish to be charged for the next billing cycle.
+            Polar emails a receipt for each charge and, for yearly plans, a
+            renewal reminder 30 days before the renewal. Lemon Squeezy sends a
+            renewal reminder and receipt by email in advance of each charge. It
+            is your responsibility to review these emails, keep track of your
+            renewal date, and cancel your subscription before it if you do not
+            wish to be charged for the next billing cycle.
           </p>
           <p className="privacy-text">
             We are not responsible for renewal charges resulting from a failure
@@ -95,7 +127,25 @@ const TermsOfServicePage = () => {
 
           <p className="privacy-text">
             <strong>How to cancel:</strong> You may cancel your subscription at
-            any time through your{" "}
+            any time through{" "}
+            <a
+              href="https://license-webhooks-130015463901.us-central1.run.app/manage"
+              className="privacy-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Manage your subscription
+            </a>{" "}
+            (enter your license key and it opens your{" "}
+            <a
+              href="https://polar.sh/thinksolv-technologies-opc-private-limited/portal"
+              className="privacy-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Polar customer portal
+            </a>{" "}
+            or your{" "}
             <a
               href="https://thinksolv.lemonsqueezy.com/billing"
               className="privacy-link"
@@ -104,7 +154,7 @@ const TermsOfServicePage = () => {
             >
               Lemon Squeezy customer portal
             </a>
-            , or by contacting us at{" "}
+            ), or by contacting us at{" "}
             <a href="mailto:help@thinksolv.com" className="privacy-link">
               help@thinksolv.com
             </a>
@@ -131,9 +181,9 @@ const TermsOfServicePage = () => {
             applicable law.
           </p>
           <p className="privacy-text">
-            Approved refunds are issued to the original payment method via Lemon
-            Squeezy and take 7 working days to appear, depending on your bank or
-            card issuer.
+            Approved refunds are issued to the original payment method via Polar
+            or Lemon Squeezy, whichever processed your purchase, and take 7
+            working days to appear, depending on your bank or card issuer.
           </p>
 
           <p className="privacy-text">
@@ -153,7 +203,7 @@ const TermsOfServicePage = () => {
           </p>
           <p className="privacy-text">
             We reserve the right to contest any chargeback or dispute by
-            providing evidence to Lemon Squeezy and/or your card issuer,
+            providing evidence to Polar or Lemon Squeezy and/or your card issuer,
             including your purchase records, license and activation status,
             extension usage and access logs, IP addresses, support
             correspondence, and records of the renewal notice emails sent to

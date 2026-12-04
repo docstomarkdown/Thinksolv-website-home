@@ -5,7 +5,7 @@ import "../styles/PrivacyPage.css";
 const DEFAULT_SUBTITLE = (
   <>
     for Google Chrome Extension <b>ChatGPT to Word or PDF</b> and{" "}
-    <b>ChatGPT to Google Docs or PDF</b> and {" "} 
+    <b>ChatGPT to PDF</b> and {" "}
     <b>Claude to PDF, Word and Google Docs</b>
   </>
 );
@@ -28,7 +28,7 @@ const PrivacyPage = ({ extensionName, sourceName = "ChatGPT/Claude" }) => {
 
       <div className="privacy-content">
         <p className="privacy-effective-date">
-          Effective Date: December 17, 2024
+          Effective Date: December 4, 2026
         </p>
 
         <section className="privacy-section">
@@ -46,7 +46,10 @@ const PrivacyPage = ({ extensionName, sourceName = "ChatGPT/Claude" }) => {
             This includes the {sourceName} responses or chat content you convert to Google Docs, Word, or PDF format. We do not collect, store, or retain this content—it is processed and immediately discarded after the conversion is complete.
           </p>
           <p className="privacy-text">
-            We only collect your email address when you voluntarily provide it to us—for example, when you contact us for support or feedback. We do not gather, store, or transmit any other personal information that can be used to identify you, such as your name, address, phone number, or location.
+            We collect your email address when you voluntarily provide it to us—for example, when you contact us for support or feedback—and, if you buy a paid plan, the purchase details described below. Apart from these, we do not gather, store, or transmit any other personal information that can be used to identify you, such as your address, phone number, or location.
+          </p>
+          <p className="privacy-text">
+            <strong>Paid plans:</strong> Purchases are handled by our payment partner and Merchant of Record, Polar (Lemon Squeezy for subscriptions bought earlier). They collect your payment details; we never see your card number. They share with us your name, email address, the plan you bought, its status, and your license key. When you add a license key to the extension, the extension sends the key and an identifier for that browser installation to our server, which checks the key with Polar or Lemon Squeezy.
           </p>
         </section>
 
@@ -55,6 +58,7 @@ const PrivacyPage = ({ extensionName, sourceName = "ChatGPT/Claude" }) => {
           <ul className="privacy-list">
             <li><strong>Content Data:</strong> HTML/chat content submitted for conversion</li>
             <li><strong>Contact Information:</strong> Email address voluntarily provided</li>
+            <li><strong>Purchase and License Data:</strong> Name, email address, plan, subscription status, and license key from our payment partner; the license key's activations</li>
             <li><strong>Technical Data:</strong> Temporary IP address or system logs processed automatically during server execution, if applicable</li>
           </ul>
         </section>
@@ -67,6 +71,9 @@ const PrivacyPage = ({ extensionName, sourceName = "ChatGPT/Claude" }) => {
           <p className="privacy-text">
             Any email address you provide is used solely for communication purposes—to respond to your inquiries, provide support, or address feedback. We do not use your information for marketing, advertising, or any purpose other than direct communication with you.
           </p>
+          <p className="privacy-text">
+            Purchase and license data is used to deliver and check your license, send you your purchase email with your license key, answer billing questions, and keep the records that tax and accounting law requires.
+          </p>
         </section>
 
         <section className="privacy-section">
@@ -76,6 +83,9 @@ const PrivacyPage = ({ extensionName, sourceName = "ChatGPT/Claude" }) => {
           </p>
           <p className="privacy-text">
             If you contact us and provide your email address, we retain that information only for as long as necessary to fulfill your request and maintain our support records. You may request deletion of your contact information at any time by contacting us.
+          </p>
+          <p className="privacy-text">
+            Purchase and license records are kept while your license is in use, and afterwards for as long as tax and accounting law requires.
           </p>
         </section>
 
@@ -90,7 +100,7 @@ const PrivacyPage = ({ extensionName, sourceName = "ChatGPT/Claude" }) => {
           <ul className="privacy-list">
             <li>When required by law, court order, or governmental authority</li>
             <li>To protect our rights, safety, or property, or that of our users</li>
-            <li>With service providers who assist us in operating our business (e.g., email delivery), subject to confidentiality obligations</li>
+            <li>With service providers who assist us in operating our business (e.g., payment processing by Polar and Lemon Squeezy, email delivery), subject to confidentiality obligations</li>
           </ul>
           <p className="privacy-text">
             We do not share user data with any advertising networks, data brokers, or analytics services.
